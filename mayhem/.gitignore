@@ -1,0 +1,3 @@
+# Output of mayhem/build.sh (objects, archives, linked binaries); removed by `git clean -ffdX`.
+build/
+bin/

@@ -1,0 +1,9 @@
+project: savantenvs/SPTAG
+target: fuzz_vector_reader
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_vector_reader/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_vector_reader
+    libfuzzer: true
+    timeout: 10

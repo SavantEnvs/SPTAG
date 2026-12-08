@@ -1,0 +1,1 @@
+$resultnum:3 #AACAPwAAAEAAAEBAAACAQA== $datatype:float

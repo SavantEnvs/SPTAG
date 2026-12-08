@@ -1,0 +1,9 @@
+project: savantenvs/SPTAG
+target: fuzz_load_index_file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_load_index_file/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_load_index_file
+    libfuzzer: true
+    timeout: 10
